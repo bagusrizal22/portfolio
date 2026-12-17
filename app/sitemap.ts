@@ -19,8 +19,6 @@ export default async function sitemap() {
     "/post",
     "/material",
     "/personal",
-    "/guestbook",
-    "/note",
   ];
 
   const staticEntries = staticRoutes.map((route) => ({

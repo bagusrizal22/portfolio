@@ -18,7 +18,7 @@ export const siteItems = {
     twitter: "https://twitter.com/bagusrizalll",
     github: "https://github.com/bagusrizal22",
     email: "bagusrizal175@gmail.com",
-    personalSite: "https://bagusrizal.my.id",
+    personalSite: "https://bagusrizal.web.id",
   },
 };
 

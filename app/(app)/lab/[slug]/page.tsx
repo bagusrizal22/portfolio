@@ -115,7 +115,7 @@ export default async function Page({ params }: { params: { slug: string } }) {
             className="text-muted-foreground h-9 w-9"
           >
             <Link
-              href={`https://x.com/intent/tweet?text=${item?.name}&url=${siteItems.url || "https://bagusrizal.my.id"}/lab/${item?.slug}`}
+              href={`https://x.com/intent/tweet?text=${item?.name}&url=${siteItems.url || "https://bagusrizal.web.id"}/lab/${item?.slug}`}
               target="_blank"
               rel="noopener noreferrer"
               scroll={true}

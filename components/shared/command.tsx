@@ -1,7 +1,6 @@
 "use client";
 
 import {
-  PiBookOpenDuotone,
   PiBriefcaseDuotone,
   PiChatCircleTextDuotone,
   PiDatabaseDuotone,
@@ -10,7 +9,6 @@ import {
   PiHouseDuotone,
   PiLightningDuotone,
   PiListChecksDuotone,
-  PiNoteDuotone,
   PiNotebookDuotone,
   PiUserCircleDuotone,
   PiWarningCircleDuotone,
@@ -36,8 +34,6 @@ const staticRoutes = [
   { path: "/archive", label: "Archive", icon: PiBriefcaseDuotone },
   { path: "/lab", label: "Lab", icon: PiLightningDuotone },
   { path: "/material", label: "Material", icon: PiDatabaseDuotone },
-  { path: "/guestbook", label: "Guestbook", icon: PiBookOpenDuotone },
-  { path: "/note", label: "Note", icon: PiNoteDuotone },
   { path: "/personal", label: "Personal", icon: PiUserCircleDuotone },
   { path: "/contact", label: "Contact", icon: PiChatCircleTextDuotone },
   { path: "/bucket-list", label: "Bucket List", icon: PiListChecksDuotone },

@@ -16,6 +16,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/"],
       },
     ],
-    sitemap: "https://bagusrizal.my.id/sitemap.xml",
+    sitemap: "https://bagusrizal.web.id/sitemap.xml",
   };
 }

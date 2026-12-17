@@ -51,8 +51,10 @@ export default defineConfig({
   root: "content",
   output: {
     data: ".velite",
-    assets: "public/static",
-    base: "/static/",
+    // kept in its own folder so `clean: true` does not wipe other files
+    // that live in `public/static` (e.g. line.webp, placeholder.webp)
+    assets: "public/static/velite",
+    base: "/static/velite/",
     name: "[name]-[hash:6].[ext]",
     clean: true,
   },

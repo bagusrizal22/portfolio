@@ -3,11 +3,7 @@
 import { useInView } from "motion/react";
 import { toast } from "sonner";
 
-import {
-  PiArrowUpBold,
-  PiAtBold,
-  PiAtDuotone,
-} from "react-icons/pi";
+import { PiArrowUpBold, PiAtBold, PiAtDuotone } from "react-icons/pi";
 
 import { useRef } from "react";
 
@@ -26,7 +22,7 @@ const Footer = () => {
     if (typeof window === "undefined") return;
 
     const prefersReduced = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
+      "(prefers-reduced-motion: reduce)",
     ).matches;
 
     if (prefersReduced) {
@@ -130,17 +126,9 @@ const Footer = () => {
                   RSS
                 </Link>
                 <Link
-                  href={"/note"}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Note"
-                  className="anim hover:text-foreground"
-                  prefetch={false}
-                >
-                  Note
-                </Link>
-                <Link
-                  href={"https://github.com/bagusrizal22?tab=repositories&q=starter"}
+                  href={
+                    "https://github.com/bagusrizal22?tab=repositories&q=starter"
+                  }
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Starter repositories"
@@ -183,21 +171,10 @@ const Footer = () => {
             <p className="mb-2 font-semibold">Stay Connected</p>
 
             <p className="text-foreground/60 mb-4 max-w-64 text-center text-xs leading-relaxed font-medium text-balance md:max-w-48 md:text-left">
-              Leave a message or subscribe to my newsletter.
+              Subscribe to my newsletter.
             </p>
 
             <div className="text-foreground/80 flex flex-row items-center gap-x-6 text-sm md:flex-col md:items-start">
-              <Button
-                size={"sm"}
-                variant={"ghost"}
-                className="group/button text-foreground hover:text-foreground hover:decoration-foreground h-fit w-fit px-0 py-1 underline decoration-transparent hover:bg-transparent"
-                asChild
-              >
-                <Link href={"/guestbook"} aria-label="My Guestbook">
-                  <span className="sr-only">Leave a mark on /guestbook</span>
-                  guestbook
-                </Link>
-              </Button>
               <Button
                 size={"sm"}
                 variant={"ghost"}
